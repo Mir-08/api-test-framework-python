@@ -1,0 +1,15 @@
+base_url: "https://jsonplaceholder.typicode.com"
+timeout: 10
+retry_count: 3
+
+endpoints:
+  medidores: "/posts"
+  medidor_by_id: "/posts/{id}"
+
+headers:
+  Content-Type: "application/json"
+  Accept: "application/json"
+
+performance:
+  max_response_time_ms: 5000
+  max_response_time_under_load_ms: 8000

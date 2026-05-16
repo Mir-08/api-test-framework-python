@@ -1,0 +1,22 @@
+{
+  "medidor_schema": {
+    "type": "object",
+    "required": ["id", "userId", "title", "body"],
+    "properties": {
+      "userId": {"type": "integer"},
+      "id": {"type": "integer"},
+      "title": {"type": "string"},
+      "body": {"type": "string"}
+    }
+  },
+  "medidor_list_schema": {
+    "type": "array",
+    "items": {"$ref": "#/medidor_schema"}
+  },
+  "error_response_schema": {
+    "type": "object",
+    "properties": {
+      "error": {"type": "string"}
+    }
+  }
+}

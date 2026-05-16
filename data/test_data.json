@@ -1,0 +1,33 @@
+{
+  "medidores": [
+    {
+      "id": 1,
+      "serial": "MED-001A",
+      "ubicacion": "Madrid",
+      "activo": true,
+      "instalacion_date": "2023-01-15",
+      "last_reading": 1250.5,
+      "firmware_version": "1.2.0"
+    },
+    {
+      "id": 2,
+      "serial": "MED-002B",
+      "ubicacion": "Barcelona",
+      "activo": true,
+      "instalacion_date": "2023-03-20",
+      "last_reading": 890.3,
+      "firmware_version": "1.2.0"
+    },
+    {
+      "id": 3,
+      "serial": "MED-003C",
+      "ubicacion": "Valencia",
+      "activo": false,
+      "instalacion_date": "2022-11-10",
+      "last_reading": 0.0,
+      "firmware_version": "1.1.5"
+    }
+  ],
+  "invalid_ids": [0, -1, 99999, 100000],
+  "special_characters": ["!@#$%", "TEST-<>?", "MED-001'\"", "   spaces   "]
+}
